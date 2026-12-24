@@ -1,6 +1,13 @@
 # FinSight · Finance Analysis
 
-Nearly one in five transactions is dated before its customer registered: I flagged all 9,333 of them (18.7%) and deleted none.
+<p>
+  <picture>
+    <source media="(max-width: 1011px)" srcset="assets/finding-phone.svg">
+    <img src="assets/finding.svg" width="100%" alt="FinSight: nearly one in five transactions is dated before its customer registered. 50,069 raw rows, 69 duplicates removed, 50,000 kept, 9,333 flagged (18.7%).">
+  </picture>
+</p>
+
+I flagged all 9,333 of these transactions and deleted none.
 
 [Case study](https://omarrez2.github.io/projects/finsight-finance-analysis/) · [Power BI project](FINANACE%20ANALYSIS%20PROJECT.pbip) · [Analysis notebook](analysis/Finance_Analysis.ipynb) · [KPI SQL](analysis/sql/views.sql)
 
